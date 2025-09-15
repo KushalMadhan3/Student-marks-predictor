@@ -10,4 +10,5 @@ model = LinearRegression()
 model.fit(X_train,y_train)
 y_pred = model.predict(X_test)
 from sklearn.metrics import r2_score
-print("R Score :",r2_score(y_test,y_pred))
+
+print("R^2 Score :",r2_score(y_test,y_pred))
